@@ -59,10 +59,9 @@ The application runs with the MySQL profile.
 
 Export the required environment variables on the host machine:
 
-```bash
-export DB_USER=petclinic
-export DB_PASS=petclinicpass
-export DB_NAME=petclinic
+`export DB_USER=petclinic`
+`export DB_PASS=petclinicpass`
+`export DB_NAME=petclinic`
 
 Start the environment:
 
