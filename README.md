@@ -70,12 +70,11 @@ Start the environment:
 If the VMs already exist and you need to rerun provisioning:
 
 `vagrant provision`
-Access
 
 After successful deployment, the application is available at:
 
-http://localhost:8080
-http://192.168.56.10:8080
+- http://localhost:8080
+- http://192.168.56.10:8080
 
 ## Author
 
